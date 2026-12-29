@@ -2,7 +2,9 @@
 
 15 V conversion design. The input interface uses J5.
 
-This review tree contains documentation only. It includes no design files, firmware, models or production package. It establishes no hardware acceptance or release.
+This repository includes documentation and one approved declarative power board specification, `scripts/schgen/board_b_spec.py`, from `Takazudo/zudo-pd` revision `f700caa21759c2ef99a6296e100664f996eb4b43`. Only the schematic output path (`OUT`) changed. The project name seed (`PROJECT_NAME`) remains `board-b`.
+
+The checkout lacks the complete symbol set and schematic generator needed for a native build. The generated sheet UUID remains untested. Including this file does not imply adoption of the full source revision, PCB or hardware validation, or approval for fabrication or production.
 
 [Historical source revision](https://github.com/Takazudo/zudo-pd/tree/f700caa21759c2ef99a6296e100664f996eb4b43) · [Repository](https://github.com/Takazudo/zudo-modular-power15)
 
