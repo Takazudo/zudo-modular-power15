@@ -10,3 +10,18 @@ description: Documentation review only.
 This review tree contains documentation only. It includes no design files, firmware, models or production package. It establishes no hardware acceptance or release.
 
 [Historical source revision](https://github.com/Takazudo/zudo-pd/tree/f700caa21759c2ef99a6296e100664f996eb4b43)
+
+## Historical input interface
+
+The [historical conversion board specification](https://github.com/Takazudo/zudo-pd/blob/f700caa21759c2ef99a6296e100664f996eb4b43/scripts/schgen/board_b_spec.py#L148-L222) assigns the following pins to the input connector and probe row.
+
+| Connection | J5 input | P1 probe row |
+| --- | --- | --- |
+| +15 V | Pins 1–2 | — |
+| ATT | Pin 3 | Pin 1 |
+| PDOK | Pin 4 | Pin 2 |
+| Ground | Pins 5–6 | Pin 3 |
+
+The specification marks P1 pin 4 as unconnected.
+
+The input module, cooling and assembly preview remain outside this checkout. This project has adopted no source revision.
